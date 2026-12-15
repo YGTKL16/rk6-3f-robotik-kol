@@ -1,0 +1,139 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    defaultPrim = "rk6_3f"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "rk6_3f"
+{
+    def Scope "Materials"
+    {
+        def Material "pla_dark" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/pla_dark>
+        )
+        {
+        }
+    }
+
+    over "Geometry"
+    {
+        over "world"
+        {
+            over "base_link"
+            {
+                over "base_link" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </rk6_3f/Materials/pla_dark>
+                }
+
+                over "turntable_link"
+                {
+                    over "turntable_link" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        rel material:binding = </rk6_3f/Materials/pla_dark>
+                    }
+
+                    over "upper_arm_link"
+                    {
+                        over "upper_arm_link" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                        )
+                        {
+                            rel material:binding = </rk6_3f/Materials/pla_dark>
+                        }
+
+                        over "forearm_link"
+                        {
+                            over "forearm_link" (
+                                prepend apiSchemas = ["MaterialBindingAPI"]
+                            )
+                            {
+                                rel material:binding = </rk6_3f/Materials/pla_dark>
+                            }
+
+                            over "wrist_pitch_link"
+                            {
+                                over "wrist_pitch_link" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding = </rk6_3f/Materials/pla_dark>
+                                }
+
+                                over "wrist_roll_link"
+                                {
+                                    over "wrist_roll_link" (
+                                        prepend apiSchemas = ["MaterialBindingAPI"]
+                                    )
+                                    {
+                                        rel material:binding = </rk6_3f/Materials/pla_dark>
+                                    }
+
+                                    over "gripper_palm_link"
+                                    {
+                                        over "gripper_palm_link" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                            rel material:binding = </rk6_3f/Materials/pla_dark>
+                                        }
+
+                                        over "cam_hub_link"
+                                        {
+                                            over "cam_hub_link" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                                rel material:binding = </rk6_3f/Materials/pla_dark>
+                                            }
+                                        }
+
+                                        over "finger_1_link"
+                                        {
+                                            over "finger_link" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                                rel material:binding = </rk6_3f/Materials/pla_dark>
+                                            }
+                                        }
+
+                                        over "finger_2_link"
+                                        {
+                                            over "finger_link" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                                rel material:binding = </rk6_3f/Materials/pla_dark>
+                                            }
+                                        }
+
+                                        over "finger_3_link"
+                                        {
+                                            over "finger_link" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                                rel material:binding = </rk6_3f/Materials/pla_dark>
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

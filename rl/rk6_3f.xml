@@ -1,0 +1,103 @@
+<mujoco model="rk6_3f">
+  <compiler angle="radian" meshdir="meshes"/>
+  <option timestep="0.00416667" integrator="implicitfast" cone="elliptic" noslip_iterations="3" gravity="0 0 -9.81"/>
+  <asset>
+    <mesh name="base_link_col" file="base_link_col.obj"/>
+    <mesh name="turntable_link_col" file="turntable_link_col.obj"/>
+    <mesh name="upper_arm_link_col" file="upper_arm_link_col.obj"/>
+    <mesh name="forearm_link_col" file="forearm_link_col.obj"/>
+    <mesh name="wrist_pitch_link_col" file="wrist_pitch_link_col.obj"/>
+    <mesh name="wrist_roll_link_col" file="wrist_roll_link_col.obj"/>
+    <mesh name="gripper_palm_link_col" file="gripper_palm_link_col.obj"/>
+    <mesh name="cam_hub_link_col" file="cam_hub_link_col.obj"/>
+    <mesh name="finger_shank_col" file="finger_shank_col.obj"/>
+    <mesh name="finger_tip_col" file="finger_tip_col.obj"/>
+  </asset>
+  <default>
+    <joint damping="0.08" armature="0.01"/>
+    <geom condim="4" friction="1.4 0.01 0.005"/>
+  </default>
+  <worldbody>
+    <light name="studio_key" pos="0.35 -0.35 0.65" dir="-0.35 0.35 -0.8" diffuse="0.85 0.85 0.85"/>
+    <light name="studio_fill" pos="-0.35 0.35 0.55" dir="0.35 -0.35 -0.7" diffuse="0.45 0.48 0.55"/>
+    <geom name="workbench_geom" type="box" size="0.360000 0.360000 0.015000" pos="0.120000 0.000000 -0.015000" contype="1" conaffinity="3" friction="1.5 0.01 0.005" rgba="0.24 0.26 0.30 1"/>
+    <site name="pick_pad" type="box" size="0.055 0.060 0.001" pos="0.1700 -0.0850 0.0005" rgba="0.12 0.48 0.28 0.85"/>
+    <site name="place_tray" type="box" size="0.055 0.060 0.001" pos="0.1700 0.0950 0.0005" rgba="0.14 0.35 0.66 0.85"/>
+    <site name="target_marker" type="sphere" size="0.012" pos="0.173 0.0 -0.200" rgba="0.15 0.90 0.45 0.45"/>
+    <site name="goal_marker" type="sphere" size="0.010" pos="0.175 0.085 -0.200" rgba="0.25 0.65 0.95 0.45"/>
+    <body name="cube_red" pos="0.175000 -0.085000 0.016000">
+      <freejoint name="cube_red_free"/>
+      <geom name="cube_red_geom" type="box" size="0.016000 0.016000 0.016000" mass="0.0280" contype="1" conaffinity="3" friction="1.5 0.01 0.005" solimp="0.95 0.99 0.001" solref="0.015 1.0" rgba="0.86 0.18 0.16 1"/>
+    </body>
+    <body name="base_link" pos="0 0 0">
+      <inertial pos="-0.003149 0.000032 0.025474" mass="0.175850" diaginertia="0.00015476 0.00024263 0.00030504"/>
+      <geom name="base_col" type="mesh" mesh="base_link_col" contype="0" conaffinity="0" rgba="0.14 0.17 0.21 1"/>
+      <body name="turntable_link" pos="0.000000 0.000000 0.050000">
+        <inertial pos="-0.005396 -0.013726 0.025733" mass="0.116518" diaginertia="0.00008416 0.00006570 0.00008825"/>
+        <joint name="j1_waist_yaw" type="hinge" axis="0.000000 0.000000 1.000000" range="-2.967060 2.967060" damping="0.10" armature="0.01"/>
+        <geom name="turntable_link_col" type="mesh" mesh="turntable_link_col" contype="0" conaffinity="0" rgba="0.14 0.17 0.21 1"/>
+        <body name="upper_arm_link" pos="0.000000 0.000000 0.038000">
+          <inertial pos="-0.000000 -0.019192 0.089546" mass="0.097701" diaginertia="0.00017100 0.00013090 0.00005298"/>
+          <joint name="j2_shoulder_pitch" type="hinge" axis="0.000000 1.000000 0.000000" range="-1.658063 1.658063" damping="0.10" armature="0.01"/>
+          <geom name="upper_arm_link_col" type="mesh" mesh="upper_arm_link_col" contype="0" conaffinity="0" rgba="0.14 0.17 0.21 1"/>
+          <body name="forearm_link" pos="0.000000 0.000000 0.115000">
+            <inertial pos="0.000000 0.000010 0.031171" mass="0.036856" diaginertia="0.00003682 0.00003829 0.00000527"/>
+            <joint name="j3_elbow_pitch" type="hinge" axis="0.000000 1.000000 0.000000" range="-2.268928 2.268928" damping="0.10" armature="0.01"/>
+            <geom name="forearm_link_col" type="mesh" mesh="forearm_link_col" contype="0" conaffinity="0" rgba="0.14 0.17 0.21 1"/>
+            <body name="wrist_pitch_link" pos="0.000000 0.000000 0.086000">
+              <inertial pos="0.000000 0.000000 0.016574" mass="0.022437" diaginertia="0.00000556 0.00000452 0.00000336"/>
+              <joint name="j4_forearm_roll" type="hinge" axis="0.000000 0.000000 1.000000" range="-2.967060 2.967060" damping="0.10" armature="0.01"/>
+              <geom name="wrist_pitch_link_col" type="mesh" mesh="wrist_pitch_link_col" contype="0" conaffinity="0" rgba="0.18 0.21 0.26 1"/>
+              <body name="wrist_roll_link" pos="0.000000 0.000000 0.034000">
+                <inertial pos="-0.000000 0.000000 0.012825" mass="0.015347" diaginertia="0.00000209 0.00000289 0.00000125"/>
+                <joint name="j5_wrist_pitch" type="hinge" axis="0.000000 1.000000 0.000000" range="-1.919862 1.919862" damping="0.10" armature="0.01"/>
+                <geom name="wrist_roll_link_col" type="mesh" mesh="wrist_roll_link_col" contype="0" conaffinity="0" rgba="0.18 0.21 0.26 1"/>
+                <body name="gripper_palm_link" pos="0.000000 0.000000 0.034000">
+                  <inertial pos="0.000000 -0.000000 0.009463" mass="0.021217" diaginertia="0.00000318 0.00000335 0.00000474"/>
+                  <joint name="j6_wrist_roll" type="hinge" axis="0.000000 0.000000 1.000000" range="-3.141593 3.141593" damping="0.10" armature="0.01"/>
+                  <geom name="gripper_palm_link_col" type="mesh" mesh="gripper_palm_link_col" contype="2" conaffinity="1" rgba="0.14 0.17 0.21 1"/>
+                  <site name="tcp_site" pos="0 0 0.058000" size="0.005" rgba="0.95 0.85 0.15 0.9"/>
+                  <body name="cam_hub_link" pos="0.000000 0.000000 0.025500">
+                    <inertial pos="0.000000 -0.000000 0.002275" mass="0.002575" diaginertia="0.00000013 0.00000013 0.00000023"/>
+                    <joint name="j_gripper_cam" type="hinge" axis="0 0 1" range="0.000000 1.570796" damping="0.02" armature="0.002"/>
+                    <geom name="cam_hub_col" type="mesh" mesh="cam_hub_link_col" contype="0" conaffinity="0" rgba="0.72 0.76 0.80 1"/>
+                  </body>
+                  <body name="finger_1_link" pos="0.023000 0.000000 0.014000" quat="1.00000000 0.0 0.0 0.00000000">
+                    <inertial pos="0.005736 0.000000 0.017148" mass="0.004063" diaginertia="0.00000085 0.00000102 0.00000026"/>
+                    <joint name="j7_finger_1" type="hinge" axis="0 -1 0" range="0.000000 0.628319" damping="0.04" armature="0.003"/>
+                    <geom name="finger_1_link_shank" type="mesh" mesh="finger_shank_col" contype="2" conaffinity="1" friction="1.6 0.01 0.005" solimp="0.95 0.99 0.001" solref="0.015 1.0" rgba="0.16 0.19 0.24 1"/>
+                    <geom name="finger_1_link_tip" type="mesh" mesh="finger_tip_col" contype="2" conaffinity="1" friction="1.7 0.02 0.005" solimp="0.95 0.99 0.001" solref="0.015 1.0" rgba="0.10 0.12 0.15 1"/>
+                  </body>
+                  <body name="finger_2_link" pos="-0.011500 0.019919 0.014000" quat="0.50000000 0.0 0.0 0.86602540">
+                    <inertial pos="0.005736 0.000000 0.017148" mass="0.004063" diaginertia="0.00000085 0.00000102 0.00000026"/>
+                    <joint name="j7_finger_2" type="hinge" axis="0 -1 0" range="0.000000 0.628319" damping="0.04" armature="0.003"/>
+                    <geom name="finger_2_link_shank" type="mesh" mesh="finger_shank_col" contype="2" conaffinity="1" friction="1.6 0.01 0.005" solimp="0.95 0.99 0.001" solref="0.015 1.0" rgba="0.16 0.19 0.24 1"/>
+                    <geom name="finger_2_link_tip" type="mesh" mesh="finger_tip_col" contype="2" conaffinity="1" friction="1.7 0.02 0.005" solimp="0.95 0.99 0.001" solref="0.015 1.0" rgba="0.10 0.12 0.15 1"/>
+                  </body>
+                  <body name="finger_3_link" pos="-0.011500 -0.019919 0.014000" quat="-0.50000000 0.0 0.0 0.86602540">
+                    <inertial pos="0.005736 0.000000 0.017148" mass="0.004063" diaginertia="0.00000085 0.00000102 0.00000026"/>
+                    <joint name="j7_finger_3" type="hinge" axis="0 -1 0" range="0.000000 0.628319" damping="0.04" armature="0.003"/>
+                    <geom name="finger_3_link_shank" type="mesh" mesh="finger_shank_col" contype="2" conaffinity="1" friction="1.6 0.01 0.005" solimp="0.95 0.99 0.001" solref="0.015 1.0" rgba="0.16 0.19 0.24 1"/>
+                    <geom name="finger_3_link_tip" type="mesh" mesh="finger_tip_col" contype="2" conaffinity="1" friction="1.7 0.02 0.005" solimp="0.95 0.99 0.001" solref="0.015 1.0" rgba="0.10 0.12 0.15 1"/>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="act_j1_waist_yaw" joint="j1_waist_yaw" kp="320.0" kv="32.0" forcerange="-8.00 8.00"/>
+    <position name="act_j2_shoulder_pitch" joint="j2_shoulder_pitch" kp="380.0" kv="38.0" forcerange="-10.00 10.00"/>
+    <position name="act_j3_elbow_pitch" joint="j3_elbow_pitch" kp="320.0" kv="32.0" forcerange="-8.00 8.00"/>
+    <position name="act_j4_forearm_roll" joint="j4_forearm_roll" kp="180.0" kv="18.0" forcerange="-4.00 4.00"/>
+    <position name="act_j5_wrist_pitch" joint="j5_wrist_pitch" kp="180.0" kv="18.0" forcerange="-4.00 4.00"/>
+    <position name="act_j6_wrist_roll" joint="j6_wrist_roll" kp="140.0" kv="14.0" forcerange="-3.00 3.00"/>
+    <position name="act_j_gripper_cam" joint="j_gripper_cam" kp="30.0" kv="3.0" forcerange="-0.50 0.50"/>
+    <position name="act_j7_finger_1" joint="j7_finger_1" kp="85.0" kv="4.5" forcerange="-1.60 1.60"/>
+    <position name="act_j7_finger_2" joint="j7_finger_2" kp="85.0" kv="4.5" forcerange="-1.60 1.60"/>
+    <position name="act_j7_finger_3" joint="j7_finger_3" kp="85.0" kv="4.5" forcerange="-1.60 1.60"/>
+  </actuator>
+</mujoco>

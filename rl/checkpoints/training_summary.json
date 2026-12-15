@@ -1,0 +1,15 @@
+{
+  "stage": "dagger",
+  "best_round": 0,
+  "elapsed_s": 187.4,
+  "reach_liss_mm": 7.62,
+  "reach_5seed_mm": 5.53,
+  "reach_jerk": 0.00125,
+  "pick_succ_rate": 1.0,
+  "nom_z_peak_m": 0.0958,
+  "nom_y_final_m": 0.0858,
+  "nom_z_final_m": 0.0159,
+  "nom_max_grip_deg": 20.34,
+  "pick_jerk": 0.00378,
+  "checkpoint": "rl/checkpoints/rk6_smooth_policy.pt"
+}

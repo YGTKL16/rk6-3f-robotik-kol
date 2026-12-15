@@ -1,0 +1,315 @@
+{
+  "links": {
+    "base_link": {
+      "mass_kg": 0.17585,
+      "pla_mass_kg": 0.12085,
+      "servo_mass_kg": 0.055,
+      "com_m": [
+        -0.003149,
+        3.2e-05,
+        0.025474
+      ],
+      "inertia_kg_m2": {
+        "ixx": 0.00015476,
+        "iyy": 0.00024263,
+        "izz": 0.00030504,
+        "ixy": 2.3e-07,
+        "ixz": 3.8e-07,
+        "iyz": 1.1e-07
+      }
+    },
+    "turntable_link": {
+      "mass_kg": 0.116518,
+      "pla_mass_kg": 0.061518,
+      "servo_mass_kg": 0.055,
+      "com_m": [
+        -0.005396,
+        -0.013726,
+        0.025733
+      ],
+      "inertia_kg_m2": {
+        "ixx": 8.416e-05,
+        "iyy": 6.57e-05,
+        "izz": 8.825e-05,
+        "ixy": -8.63e-06,
+        "ixz": 7.76e-06,
+        "iyz": 1.96e-05
+      }
+    },
+    "upper_arm_link": {
+      "mass_kg": 0.097701,
+      "pla_mass_kg": 0.042701,
+      "servo_mass_kg": 0.055,
+      "com_m": [
+        -0.0,
+        -0.019192,
+        0.089546
+      ],
+      "inertia_kg_m2": {
+        "ixx": 0.000171,
+        "iyy": 0.0001309,
+        "izz": 5.298e-05,
+        "ixy": 0.0,
+        "ixz": -3e-08,
+        "iyz": 2.825e-05
+      }
+    },
+    "forearm_link": {
+      "mass_kg": 0.036856,
+      "pla_mass_kg": 0.027856,
+      "servo_mass_kg": 0.009,
+      "com_m": [
+        0.0,
+        1e-05,
+        0.031171
+      ],
+      "inertia_kg_m2": {
+        "ixx": 3.682e-05,
+        "iyy": 3.829e-05,
+        "izz": 5.27e-06,
+        "ixy": -0.0,
+        "ixz": 0.0,
+        "iyz": -1e-08
+      }
+    },
+    "wrist_pitch_link": {
+      "mass_kg": 0.022437,
+      "pla_mass_kg": 0.013437,
+      "servo_mass_kg": 0.009,
+      "com_m": [
+        0.0,
+        0.0,
+        0.016574
+      ],
+      "inertia_kg_m2": {
+        "ixx": 5.56e-06,
+        "iyy": 4.52e-06,
+        "izz": 3.36e-06,
+        "ixy": 0.0,
+        "ixz": 0.0,
+        "iyz": -0.0
+      }
+    },
+    "wrist_roll_link": {
+      "mass_kg": 0.015347,
+      "pla_mass_kg": 0.006347,
+      "servo_mass_kg": 0.009,
+      "com_m": [
+        -0.0,
+        0.0,
+        0.012825
+      ],
+      "inertia_kg_m2": {
+        "ixx": 2.09e-06,
+        "iyy": 2.89e-06,
+        "izz": 1.25e-06,
+        "ixy": -0.0,
+        "ixz": 0.0,
+        "iyz": 0.0
+      }
+    },
+    "gripper_palm_link": {
+      "mass_kg": 0.021217,
+      "pla_mass_kg": 0.012217,
+      "servo_mass_kg": 0.009,
+      "com_m": [
+        0.0,
+        -0.0,
+        0.009463
+      ],
+      "inertia_kg_m2": {
+        "ixx": 3.18e-06,
+        "iyy": 3.35e-06,
+        "izz": 4.74e-06,
+        "ixy": -0.0,
+        "ixz": 0.0,
+        "iyz": -0.0
+      }
+    },
+    "cam_hub_link": {
+      "mass_kg": 0.002575,
+      "pla_mass_kg": 0.002575,
+      "servo_mass_kg": 0.0,
+      "com_m": [
+        0.0,
+        -0.0,
+        0.002275
+      ],
+      "inertia_kg_m2": {
+        "ixx": 1.3e-07,
+        "iyy": 1.3e-07,
+        "izz": 2.3e-07,
+        "ixy": 0.0,
+        "ixz": -0.0,
+        "iyz": -0.0
+      }
+    },
+    "finger_link": {
+      "mass_kg": 0.004063,
+      "pla_mass_kg": 0.004063,
+      "servo_mass_kg": 0.0,
+      "com_m": [
+        0.005736,
+        0.0,
+        0.017148
+      ],
+      "inertia_kg_m2": {
+        "ixx": 8.5e-07,
+        "iyy": 1.02e-06,
+        "izz": 2.6e-07,
+        "ixy": 0.0,
+        "ixz": -2.8e-07,
+        "iyz": 0.0
+      }
+    }
+  },
+  "printable_parts": {
+    "p01_base_housing": {
+      "volume_cm3": 138.39,
+      "est_pla_mass_g": 94.38,
+      "bbox_mm": [
+        130.06,
+        96.4,
+        45.0
+      ],
+      "faces": 15474
+    },
+    "p01b_base_bottom_plate": {
+      "volume_cm3": 38.809,
+      "est_pla_mass_g": 26.47,
+      "bbox_mm": [
+        129.8,
+        96.14,
+        3.5
+      ],
+      "faces": 4596
+    },
+    "p02_turntable_shoulder": {
+      "volume_cm3": 90.203,
+      "est_pla_mass_g": 61.52,
+      "bbox_mm": [
+        95.0,
+        94.94,
+        55.0
+      ],
+      "faces": 11356
+    },
+    "p03_upper_arm_truss": {
+      "volume_cm3": 62.611,
+      "est_pla_mass_g": 42.7,
+      "bbox_mm": [
+        36.0,
+        50.0,
+        152.39
+      ],
+      "faces": 10824
+    },
+    "p04_forearm_housing": {
+      "volume_cm3": 40.845,
+      "est_pla_mass_g": 27.86,
+      "bbox_mm": [
+        36.0,
+        26.0,
+        97.84
+      ],
+      "faces": 8090
+    },
+    "p05_wrist_pitch_bracket": {
+      "volume_cm3": 19.703,
+      "est_pla_mass_g": 13.44,
+      "bbox_mm": [
+        26.0,
+        34.6,
+        46.69
+      ],
+      "faces": 6956
+    },
+    "p06_wrist_roll_carrier": {
+      "volume_cm3": 9.306,
+      "est_pla_mass_g": 6.35,
+      "bbox_mm": [
+        34.5,
+        14.8,
+        37.99
+      ],
+      "faces": 1528
+    },
+    "p07_gripper_palm_base": {
+      "volume_cm3": 16.119,
+      "est_pla_mass_g": 10.99,
+      "bbox_mm": [
+        50.58,
+        58.26,
+        19.5
+      ],
+      "faces": 7912
+    },
+    "p07b_gripper_palm_cap": {
+      "volume_cm3": 1.794,
+      "est_pla_mass_g": 1.22,
+      "bbox_mm": [
+        35.0,
+        34.98,
+        2.8
+      ],
+      "faces": 1828
+    },
+    "p08_central_cam_hub": {
+      "volume_cm3": 3.776,
+      "est_pla_mass_g": 2.58,
+      "bbox_mm": [
+        29.39,
+        31.35,
+        9.2
+      ],
+      "faces": 3774
+    },
+    "p09_finger_jaw": {
+      "volume_cm3": 5.957,
+      "est_pla_mass_g": 4.06,
+      "bbox_mm": [
+        28.5,
+        11.0,
+        53.5
+      ],
+      "faces": 1612
+    },
+    "p10a_prop_cube": {
+      "volume_cm3": 32.501,
+      "est_pla_mass_g": 22.17,
+      "bbox_mm": [
+        32.0,
+        32.0,
+        32.0
+      ],
+      "faces": 44
+    },
+    "p10b_prop_cylinder": {
+      "volume_cm3": 39.811,
+      "est_pla_mass_g": 27.15,
+      "bbox_mm": [
+        34.0,
+        33.98,
+        44.0
+      ],
+      "faces": 716
+    },
+    "p10c_prop_puck": {
+      "volume_cm3": 28.039,
+      "est_pla_mass_g": 19.12,
+      "bbox_mm": [
+        36.0,
+        35.98,
+        28.0
+      ],
+      "faces": 896
+    }
+  },
+  "totals": {
+    "total_pla_g": 299.7,
+    "total_servo_g": 201.0,
+    "total_arm_mass_g": 500.7,
+    "mg996r_count": 3,
+    "sg90_count": 4
+  }
+}

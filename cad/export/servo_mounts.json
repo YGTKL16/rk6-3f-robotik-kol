@@ -1,0 +1,118 @@
+{
+  "base_link": [
+    {
+      "id": "s1_waist",
+      "type": "MG996R",
+      "pos_mm": [
+        0.0,
+        0.0,
+        46.5
+      ],
+      "rot_xyz_deg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "turntable_link": [
+    {
+      "id": "s2_shoulder",
+      "type": "MG996R",
+      "pos_mm": [
+        0.0,
+        -10.55,
+        38.0
+      ],
+      "rot_xyz_deg": [
+        -90.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "upper_arm_link": [
+    {
+      "id": "s3_elbow",
+      "type": "MG996R",
+      "pos_mm": [
+        0.0,
+        -16.55,
+        115.0
+      ],
+      "rot_xyz_deg": [
+        -90.0,
+        -90.0,
+        0.0
+      ]
+    }
+  ],
+  "forearm_link": [
+    {
+      "id": "s4_roll",
+      "type": "SG90",
+      "pos_mm": [
+        0.0,
+        0.0,
+        59.75
+      ],
+      "rot_xyz_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": "bottom_centered_v2"
+    }
+  ],
+  "wrist_pitch_link": [
+    {
+      "id": "s5_pitch",
+      "type": "SG90",
+      "pos_mm": [
+        0.0,
+        0.0,
+        3.7
+      ],
+      "rot_xyz_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": "bottom_centered_v2"
+    }
+  ],
+  "wrist_roll_link": [
+    {
+      "id": "s6_roll",
+      "type": "SG90",
+      "pos_mm": [
+        0.0,
+        0.0,
+        10.5
+      ],
+      "rot_xyz_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": "bottom_centered_v2"
+    }
+  ],
+  "gripper_palm_link": [
+    {
+      "id": "s7_gripper",
+      "type": "SG90",
+      "pos_mm": [
+        0.0,
+        0.0,
+        0.05
+      ],
+      "rot_xyz_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": "bottom_centered_v2"
+    }
+  ]
+}

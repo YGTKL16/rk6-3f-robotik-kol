@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# Unreal Engine generated / cache folders
+ue5_project/Saved/
+ue5_project/Intermediate/
+ue5_project/DerivedDataCache/
+ue5_project/Binaries/
+ue5_project/Build/
+ue5_project/*.sln
+
+# Stray binaries & raw reference archives
+ucode.elf
+WhatsApp*
+docs/references/
+
+# OS / Editor / Env / Logs
+.DS_Store
+Thumbs.db
+*.swp
+*.log
+.env
+.env.*
+_site/
